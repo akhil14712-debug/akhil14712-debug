@@ -1,5 +1,4 @@
-# 💫 About Me:
-<br>Entry-level Software Engineer with strong expertise in Java, Spring Boot, and REST API development. Experienced<br>in designing scalable backend systems and full-stack applications using React.js and MySQL. Strong foundation in<br>Data Structures, Object-Oriented Programming, and Software Development Life Cycle (SDLC). Passionate about<br>problem-solving and building efficient, high-quality software solutions aligned with industry standards.
+
 
 
 ## 🌐 Socials:
